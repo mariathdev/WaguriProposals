@@ -1,0 +1,13 @@
+{
+  "empresa": "Waguri",
+  "cliente": "Estúdio Aurora",
+  "referencia": "WP-001",
+  "projeto": "Portal de atendimento",
+  "prazo": "20 dias úteis",
+  "validade": "15 dias",
+  "itens": [
+    {"descricao": "Mapeamento do atendimento", "quantidade": 1, "valor": "1200.00"},
+    {"descricao": "Desenvolvimento do portal", "quantidade": 1, "valor": "4800.00"},
+    {"descricao": "Sessão de treinamento", "quantidade": 2, "valor": "450.00"}
+  ]
+}

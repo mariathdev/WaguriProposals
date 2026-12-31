@@ -1,0 +1,7 @@
+*.docx
+*.html
+*.local.json
+__pycache__/
+.venv/
+saida/
+proposta.local.json

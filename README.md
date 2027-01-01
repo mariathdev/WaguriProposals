@@ -16,6 +16,15 @@ O Estúdio Aurora precisa de um portal de atendimento e duas sessões de treinam
 
 [Ver no celular](docs/screenshots/mobile.png) · Dados e preços fictícios.
 
+<details>
+<summary>Do orçamento ao arquivo</summary>
+
+Altere as quantidades no exemplo e gere a proposta de novo. Confira o total na prévia antes de abrir o Word.
+
+[Dados de exemplo](exemplo.json) · [Geração](gerar_proposta.py)
+
+</details>
+
 ## Primeira proposta
 
 Use Python 3.10 ou superior. Os comandos abaixo geram o exemplo sem precisar de um modelo do Word.
@@ -50,4 +59,4 @@ No Windows, use `RODAR.bat proposta.local.json`. Os arquivos locais e a pasta de
 
 Execute `python -m unittest` para verificar totais, personalização, validação e proteção contra sobrescrita no modo JSON.
 
-<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
+<p align="center"><a href="https://waguri.dev/"><img src="docs/brand/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>

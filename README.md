@@ -2,7 +2,7 @@
   <img src="docs/images/banner.svg" width="100%" alt="Waguri Proposals">
 </h1>
 
-<p align="center"><strong>Uma proposta comercial em Word e uma prévia para o navegador.</strong></p>
+<p align="center"><strong>Gere uma proposta comercial em Word e confira a prévia no navegador.</strong></p>
 
 <p align="center">
   <a href="#primeira-proposta">Primeira proposta</a> ·
@@ -10,7 +10,7 @@
   <a href="#testes">Testes</a>
 </p>
 
-O Estúdio Aurora precisa de um portal de atendimento e duas sessões de treinamento. O [exemplo](exemplo.json) reúne os três serviços, calcula os subtotais e prepara os dois documentos com o mesmo valor final.
+O Estúdio Aurora precisa de um portal de atendimento e de duas sessões de treinamento. O [arquivo de exemplo](exemplo.json) reúne os dois itens. O gerador calcula os subtotais e usa o mesmo valor final no Word e na prévia em HTML.
 
 [![Prévia HTML da proposta de portal para o Estúdio Aurora](docs/screenshots/proposta.png)](docs/screenshots/proposta.png)
 
@@ -36,7 +36,7 @@ python -m pip install -r requirements.txt
 python gerar_proposta.py exemplo.json
 ```
 
-Abra `saida/WP-001.html` para conferir os valores e `saida/WP-001.docx` para editar o documento. As alterações manuais no Word ficam apenas no Word.
+Abra `saida/WP-001.html` para conferir os valores e `saida/WP-001.docx` para editar a proposta. As alterações feitas no Word não atualizam a prévia nem o arquivo JSON.
 
 ## Personalização
 
@@ -45,7 +45,7 @@ Copie `exemplo.json` para `proposta.local.json` e edite os campos.
 | Campo | Como usar |
 | --- | --- |
 | `empresa`, `cliente`, `projeto` | Informe quem envia, quem recebe e qual é a entrega. O símbolo da Waguri só aparece quando ela é a empresa. |
-| `referencia` | Use uma referência inédita por versão, como `WP-002`. O gerador preserva documentos anteriores. |
+| `referencia` | Escolha uma referência nova para cada versão, como `WP-002`. O gerador preserva os documentos anteriores. |
 | `prazo`, `validade` | Especifique o prazo da entrega e a validade dos preços. |
 | `itens` | Cada linha recebe descrição, quantidade inteira positiva e valor unitário em reais, como `"450.00"`. |
 
